@@ -17,8 +17,7 @@ projet_FTML/
 ```
 
 ## Exercices 1 à 3 (M + C)
-
-Preuves mathématiques formelles en markdown (LaTeX) et simulations Python exécutées dans le même notebook.
+Preuves mathématiques et simulations Python exécutées dans le même notebook.
 
 | Exercice | Notebook | Résumé |
 |---|---|---|
